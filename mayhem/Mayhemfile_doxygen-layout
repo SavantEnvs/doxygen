@@ -1,0 +1,8 @@
+project: savantenvs/doxygen
+target: doxygen-layout
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/doxygen-layout/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/doxyfuzz layout @@
+    timeout: 10

@@ -1,0 +1,12 @@
+msc {
+  hscale = "1.5";
+  a [label="Client"], b [label="Server"], c;
+  a->b [label="request", URL="\ref Fixed"];
+  b=>c [label="call"];
+  c>>b [label="return"];
+  b-xa [label="lost"];
+  --- [label="separator"];
+  a box b [label="box", textbgcolour="#ff0000"];
+  |||;
+  b note c [label="note"];
+}

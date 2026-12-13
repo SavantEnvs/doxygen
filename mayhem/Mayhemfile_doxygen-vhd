@@ -1,0 +1,8 @@
+project: savantenvs/doxygen
+target: doxygen-vhd
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/doxygen-vhd/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/doxyfuzz vhd @@
+    timeout: 10

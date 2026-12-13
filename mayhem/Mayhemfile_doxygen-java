@@ -1,0 +1,8 @@
+project: savantenvs/doxygen
+target: doxygen-java
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/doxygen-java/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/doxyfuzz java @@
+    timeout: 10

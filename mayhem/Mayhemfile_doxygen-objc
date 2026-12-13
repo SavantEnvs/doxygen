@@ -1,0 +1,8 @@
+project: savantenvs/doxygen
+target: doxygen-objc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/doxygen-objc/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/doxyfuzz m @@
+    timeout: 10
